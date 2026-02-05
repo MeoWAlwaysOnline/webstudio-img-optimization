@@ -1,0 +1,60 @@
+.services > .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.services {
+    display: flex;
+    padding-bottom: 94px;
+}
+
+.services__title {
+    margin-bottom: 50px;
+    justify-self: center;
+}
+
+
+.services__item {
+    width: 370px;
+    height: 294px;
+    gap: 60px;
+}
+
+.services {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+}
+
+.services__images {
+    display: flex;
+    gap: 30px;
+    position: relative;
+    list-style: none;
+}
+
+.services__images > li {
+    position: relative;
+}
+
+.services__label {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 2px;
+    height: 70px;
+    background: rgba(47, 48, 58, 0.8);
+    width: 100%;
+    text-align: center;
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    text-align: center;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}

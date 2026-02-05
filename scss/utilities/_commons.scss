@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+a {
+  color: inherit; /* Inherit color from parent */
+  text-decoration: none; /* Remove underline */
+  cursor: pointer; /* Ensure cursor remains a pointer */
+}
+
+button {
+    border: none;
+    background-color: initial;
+}
+
+
+ul , li , ol {
+    padding: 0px;
+    margin: 0px;
+}
+
+
+body {
+    font-family: "Roboto";
+    
+}
+
+.container {
+    width: 1170px;
+    margin: auto;
+}

@@ -1,0 +1,75 @@
+.footer > {
+   display: flex;
+}
+
+footer > .container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 70px;
+}
+
+.footer__title {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+.footer__icon {
+    fill: #FFFFFF;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 51px;
+}
+
+
+.footer__input {
+    background-color: rgba(47, 48, 58, 1);
+    border: solid 1px rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 15px;
+    width: 358px;
+    color: rgba(255, 255, 255, 1);
+}
+
+.footer__button--subscribe {
+    background-color: rgba(33, 150, 243, 1);
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 30px;
+    letter-spacing: 6%;
+    text-align: center;
+    border-radius: 4px;
+    margin-left: 12px;
+    color: rgba(255, 255, 255, 1);
+    padding: 10px 28px 10px 28px;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+}
+
+.footer__button--subscribe:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2));
+    cursor: pointer;
+}
+
+.footer__button--subscribe:active {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3));
+    cursor: pointer;
+}
+
+
+.footer__button-icon {
+    width: 20px;
+    height: 20px;
+    fill: rgba(255, 255, 255, 1);
+    align-items: center;
+    margin-left: 10px;
+}
